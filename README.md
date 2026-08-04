@@ -1,9 +1,14 @@
-<h1 align="center">Hi 👋, I'm Eve</h1>
-<h3 align="center">CPE</h3>
+<h1 align="center">Hi 👋, I'm NongEve</h1>
+<h3 align="center">Junior Full Stack Developer</h3>
+
 <p align="left">
-- I am Newbie na ka. 🤓 <br>
-- Student of Computer Engineering. 💻<br>
-- Rajamangala University of Technology Thanyaburi. 🎓
+
+🎂 Born in <b>2003</b><br>
+🎓 Bachelor of Engineering in Computer Engineering (Graduated in 2025)<br>
+🏫 Faculty of Engineering, Rajamangala University of Technology Thanyaburi, Thailand<br>
+📚 Graduated from Nangrong Wittaya School (2021)<br>
+💻 Passionate about Full Stack Development, Mobile Applications, and Backend Systems
+
 </p>
 
 <h3 align="left">Connect with me:</h3>
